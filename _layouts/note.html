@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<div class="docs-layout">
+  <aside class="docs-sidebar">
+    <p class="sidebar-title">笔记目录</p>
+    <nav class="sidebar-nav">
+      {% assign notes = site.notes | reverse %}
+      {% for note in notes %}
+      <a href="{{ note.url | relative_url }}" {% if note.url == page.url %}class="active"{% endif %}>{{ note.title }}</a>
+      {% endfor %}
+    </nav>
+  </aside>
+
+  <article class="article docs-content">
+    <header class="article-header">
+      <div class="meta">
+        {% if page.tags.first %}<span class="tag">{{ page.tags.first }}</span>{% endif %}
+        <time>{{ page.date | date: "%Y-%m-%d" }}</time>
+      </div>
+      <h1>{{ page.title }}</h1>
+    </header>
+    <div class="article-body">
+      {{ content }}
+    </div>
+  </article>
+</div>

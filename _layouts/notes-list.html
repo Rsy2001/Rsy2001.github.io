@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<h1 class="page-title">{{ page.title }}</h1>
+<p class="page-desc">{{ page.description }}</p>
+
+<div class="list">
+  {% assign notes = site.notes | reverse %}
+  {% for note in notes %}
+  <a class="card" href="{{ note.url | relative_url }}">
+    <div class="meta">
+      {% if note.tags.first %}<span class="tag">{{ note.tags.first }}</span>{% endif %}
+      <time>{{ note.date | date: "%Y-%m-%d" }}</time>
+    </div>
+    <h3>{{ note.title }}</h3>
+    <p>{{ note.description | default: note.excerpt | strip_html | truncate: 100 }}</p>
+  </a>
+  {% endfor %}
+</div>

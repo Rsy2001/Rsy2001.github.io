@@ -1,0 +1,36 @@
+title: Syren
+description: 记录学习、笔记和一些想法。
+url: "https://rsy2001.github.io"
+baseurl: ""
+lang: zh-CN
+timezone: Asia/Shanghai
+markdown: kramdown
+highlighter: rouge
+permalink: /blog/:title/
+
+collections:
+  notes:
+    output: true
+    permalink: /notes/:path/
+    sort_by: date
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      nav: blog
+  - scope:
+      path: ""
+      type: notes
+    values:
+      layout: note
+      nav: notes
+  - scope:
+      path: ""
+    values:
+      layout: page
+
+exclude:
+  - README.md

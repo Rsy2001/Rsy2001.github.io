@@ -1,0 +1,68 @@
+---
+layout: default
+---
+<section class="hero">
+  <p class="eyebrow">Personal Blog</p>
+  <h1>你好，我是 {{ site.title }}。</h1>
+  <p>{{ site.description }} 不追求复杂，只把值得留下的东西写清楚。</p>
+  <div class="hero-actions">
+    <a class="button primary" href="{{ '/notes/' | relative_url }}">开始阅读</a>
+    <a class="button" href="{{ '/about/' | relative_url }}">关于我</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>最近更新</h2>
+  </div>
+  <div class="grid">
+    {% for post in site.posts limit:4 %}
+    <a class="card" href="{{ post.url | relative_url }}">
+      <div class="meta"><span class="tag">博客</span><time>{{ post.date | date: "%Y-%m-%d" }}</time></div>
+      <h3>{{ post.title }}</h3>
+      <p>{{ post.description | default: post.excerpt | strip_html | truncate: 80 }}</p>
+    </a>
+    {% endfor %}
+    {% assign notes = site.notes | reverse %}
+    {% for note in notes limit:4 %}
+    <a class="card" href="{{ note.url | relative_url }}">
+      <div class="meta"><span class="tag">笔记</span><time>{{ note.date | date: "%Y-%m-%d" }}</time></div>
+      <h3>{{ note.title }}</h3>
+      <p>{{ note.description | default: note.excerpt | strip_html | truncate: 80 }}</p>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="grid">
+    <div>
+      <div class="section-head">
+        <h2>笔记</h2>
+        <a href="{{ '/notes/' | relative_url }}">全部笔记 →</a>
+      </div>
+      <div class="list">
+        {% for note in notes limit:3 %}
+        <a class="card" href="{{ note.url | relative_url }}">
+          <div class="meta"><time>{{ note.date | date: "%Y-%m-%d" }}</time></div>
+          <h3>{{ note.title }}</h3>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+    <div>
+      <div class="section-head">
+        <h2>博客</h2>
+        <a href="{{ '/blog/' | relative_url }}">全部博客 →</a>
+      </div>
+      <div class="list">
+        {% for post in site.posts limit:3 %}
+        <a class="card" href="{{ post.url | relative_url }}">
+          <div class="meta"><time>{{ post.date | date: "%Y-%m-%d" }}</time></div>
+          <h3>{{ post.title }}</h3>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
