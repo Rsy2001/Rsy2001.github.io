@@ -1378,7 +1378,7 @@ pre code {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #b433f0;
+  background: #c6c2ff;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -2827,12 +2827,12 @@ header.header {
 .sub-menu .menu-item {
   display: inline-block;
 }
-/* 对齐 sunhang.github.io 的 NexT 5.1.4 Mist 排版 */
+/* 配色与格式照搬 sunhang.github.io（NexT 5.1.4 Mist 原版） */
 body {
   font-family: 'Lato', "PingFang SC", "Microsoft YaHei", sans-serif;
   font-size: 14px;
   line-height: 2;
-  color: #000;
+  color: #555;
   background: #fff;
 }
 @media (min-width: 1600px) {
@@ -2863,9 +2863,6 @@ h5 {
 h6 {
   font-size: 14px;
 }
-.post-title {
-  font-size: 24px;
-}
 @media (max-width: 767px) {
   h1 {
     font-size: 20px;
@@ -2885,9 +2882,6 @@ h6 {
   h6 {
     font-size: 10px;
   }
-  .post-title {
-    font-size: 20px;
-  }
 }
 .post-body p {
   margin: 0 0 20px 0;
@@ -2895,7 +2889,7 @@ h6 {
 .post-body blockquote {
   margin: 0 0 20px 0;
   padding: 0 15px;
-  color: #000;
+  color: #666;
   border-left: 4px solid #ddd;
   background: none;
 }
@@ -2903,7 +2897,7 @@ h6 {
   font-family: consolas, Menlo, "PingFang SC", "Microsoft YaHei", monospace;
   padding: 2px 4px;
   overflow-wrap: break-word;
-  color: #000;
+  color: #555;
   background: #eee;
   border-radius: 3px;
   font-size: 13px;
@@ -2929,115 +2923,94 @@ h6 {
   background: none;
   text-shadow: none;
 }
-/* 标题纯黑 */
-.post-title {
-  color: #000;
-}
-.posts-expand .post-title-link {
-  color: #000;
-}
-.posts-expand .post-title-link::before {
-  background: #000;
-}
-/* 灰字全改纯黑 */
+/* Mist 原版色板 */
 :root {
-  --text-color: #000;
-  --link-color: #000;
-  --link-hover-color: #000;
-  --blockquote-color: #000;
-}
-/* 顶栏黑底白字 */
-.header,
-.header-inner,
-.site-nav {
-  background: #000;
-}
-.brand,
-.site-title {
-  color: #fff;
-}
-.brand:hover {
-  color: #fff;
-}
-.site-subtitle {
-  color: #bbb;
-}
-.menu-item a {
-  color: #fff;
-}
-.menu-item a:hover,
-.menu-item-active a {
-  color: #fff;
-  background: rgba(255,255,255,0.15);
-}
-/* 视觉修正：纯白内容区 / 通栏黑顶栏 / 白底侧栏 / 黑色meta / 收紧间距 */
-:root {
+  --text-color: #555;
+  --link-color: #555;
+  --link-hover-color: #222;
+  --blockquote-color: #666;
   --content-bg-color: #fff;
   --card-bg-color: #fff;
-  --menu-item-bg-color: rgba(255,255,255,0.15);
+  --menu-item-bg-color: #e1e1e1;
+  --brand-color: #222;
 }
-body {
-  background: #fff !important;
-  color: #000 !important;
-}
-.header,
-.header-inner {
-  background: #000 !important;
-}
-.main-inner,
-.post-block {
-  background: #fff !important;
-}
-.sidebar,
-.sidebar-inner {
-  background: #fff !important;
-  color: #000 !important;
-}
-.sidebar {
-  border-left: 1px solid #eee;
-}
-.sidebar a,
-.sidebar-nav li,
-.site-state-item-count,
-.site-state-item-name,
-.site-author-name,
-.site-description,
-.post-toc a {
-  color: #000 !important;
-}
-.sidebar-nav li.sidebar-nav-active {
-  color: #000 !important;
-  border-bottom-color: #000 !important;
-}
-.post-meta-item,
-.post-meta-item a,
-.post-description {
-  color: #000 !important;
-}
-.menu-item a.menu-item-active {
-  background: rgba(255,255,255,0.15) !important;
-  color: #fff !important;
-}
-.post-eof {
-  margin: 40px auto 30px !important;
-  background: #ddd !important;
-}
-/* 通栏黑顶栏：header 撑满视口，内容仍居中 800px */
+/* 通栏浅灰顶栏：brand 黑字上下黑线，菜单素色 */
 header.header {
   width: 100% !important;
   max-width: none !important;
   margin: 0 !important;
-  padding: 20px max(20px, calc((100% - 800px) / 2)) !important;
+  padding: 25px max(20px, calc((100% - 800px) / 2)) 20px !important;
+  background: #f5f5f5 !important;
 }
-/* 首页文章间距收紧 */
-.posts-expand .post-block:not(:first-of-type) {
-  margin-top: 60px !important;
+.brand {
+  background: none !important;
+  color: #222 !important;
+  padding: 2px 1px !important;
 }
-.post-block:first-of-type {
-  padding-top: 40px !important;
+.brand:hover {
+  color: #222 !important;
 }
-/* 侧栏去掉过渡与内阴影，避免合成层渲染异常 */
+.site-title {
+  color: #222 !important;
+  font-size: 22px !important;
+  font-weight: bolder !important;
+}
+.site-subtitle {
+  display: none !important;
+}
+.menu-item a {
+  color: #555 !important;
+  background: none !important;
+  border: none !important;
+}
+.menu-item a:hover,
+.menu-item a.menu-item-active {
+  color: #222 !important;
+  background: #e1e1e1 !important;
+}
+/* 正文区纯白，标题/meta 左对齐灰字（Mist 原版） */
+.main-inner,
+.post-block {
+  background: #fff !important;
+}
+.posts-expand .post-title {
+  font-size: 26px !important;
+  font-weight: 400 !important;
+  text-align: left !important;
+}
+.posts-expand .post-title-link {
+  color: #555 !important;
+}
+.posts-expand .post-title-link::before {
+  background: #222 !important;
+}
+.posts-expand .post-meta {
+  text-align: left !important;
+  margin: 5px 0 20px !important;
+}
+.post-meta-item,
+.post-meta-item a {
+  color: #999 !important;
+}
+.post-description {
+  color: #555 !important;
+}
+.post-button {
+  text-align: left !important;
+}
+@media (max-width: 767px) {
+  .posts-expand .post-title {
+    font-size: 22px !important;
+    text-align: center !important;
+  }
+  .posts-expand .post-meta {
+    text-align: center !important;
+  }
+}
+.footer {
+  background: #f5f5f5 !important;
+}
+/* 侧栏保持 Mist 原版深色，仅去掉滑入过渡避免渲染异常 */
 .sidebar {
   transition: none !important;
-  box-shadow: none !important;
 }
