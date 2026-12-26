@@ -1378,7 +1378,7 @@ pre code {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #0bf1fb;
+  background: #8a307c;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -2832,7 +2832,7 @@ body {
   font-family: 'Lato', "PingFang SC", "Microsoft YaHei", sans-serif;
   font-size: 14px;
   line-height: 2;
-  color: #555;
+  color: #000;
   background: #fff;
 }
 @media (min-width: 1600px) {
@@ -2895,7 +2895,7 @@ h6 {
 .post-body blockquote {
   margin: 0 0 20px 0;
   padding: 0 15px;
-  color: #666;
+  color: #000;
   border-left: 4px solid #ddd;
   background: none;
 }
@@ -2903,7 +2903,7 @@ h6 {
   font-family: consolas, Menlo, "PingFang SC", "Microsoft YaHei", monospace;
   padding: 2px 4px;
   overflow-wrap: break-word;
-  color: #555;
+  color: #000;
   background: #eee;
   border-radius: 3px;
   font-size: 13px;
@@ -2929,10 +2929,7 @@ h6 {
   background: none;
   text-shadow: none;
 }
-/* 标题纯黑（正文保持 #555） */
-.site-title {
-  color: #000;
-}
+/* 标题纯黑 */
 .post-title {
   color: #000;
 }
@@ -2941,4 +2938,35 @@ h6 {
 }
 .posts-expand .post-title-link::before {
   background: #000;
+}
+/* 灰字全改纯黑 */
+:root {
+  --text-color: #000;
+  --link-color: #000;
+  --link-hover-color: #000;
+  --blockquote-color: #000;
+}
+/* 顶栏黑底白字 */
+.header,
+.header-inner,
+.site-nav {
+  background: #000;
+}
+.brand,
+.site-title {
+  color: #fff;
+}
+.brand:hover {
+  color: #fff;
+}
+.site-subtitle {
+  color: #bbb;
+}
+.menu-item a {
+  color: #fff;
+}
+.menu-item a:hover,
+.menu-item-active a {
+  color: #fff;
+  background: rgba(255,255,255,0.15);
 }
