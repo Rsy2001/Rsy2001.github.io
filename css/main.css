@@ -1378,7 +1378,7 @@ pre code {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #5cb5ec;
+  background: #65ec81;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -3021,4 +3021,8 @@ header.header {
   .posts-expand .post-meta {
     justify-content: center !important;
   }
+}
+/* 入场动画提速：animate.css 默认 1s 太慢 */
+.animated {
+  animation-duration: 0.25s !important;
 }
