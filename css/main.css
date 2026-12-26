@@ -1378,7 +1378,7 @@ pre code {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #86ffd0;
+  background: #0bf1fb;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -2928,4 +2928,17 @@ h6 {
   color: #4d4d4c;
   background: none;
   text-shadow: none;
+}
+/* 标题纯黑（正文保持 #555） */
+.site-title {
+  color: #000;
+}
+.post-title {
+  color: #000;
+}
+.posts-expand .post-title-link {
+  color: #000;
+}
+.posts-expand .post-title-link::before {
+  background: #000;
 }
