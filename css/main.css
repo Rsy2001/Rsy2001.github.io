@@ -1378,7 +1378,7 @@ pre code {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #8a307c;
+  background: #fffe13;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -2969,4 +2969,56 @@ h6 {
 .menu-item-active a {
   color: #fff;
   background: rgba(255,255,255,0.15);
+}
+/* 视觉修正：纯白内容区 / 通栏黑顶栏 / 白底侧栏 / 黑色meta / 收紧间距 */
+:root {
+  --content-bg-color: #fff;
+  --card-bg-color: #fff;
+  --menu-item-bg-color: rgba(255,255,255,0.15);
+}
+body {
+  background: #fff !important;
+  color: #000 !important;
+}
+.header,
+.header-inner {
+  background: #000 !important;
+}
+.main-inner,
+.post-block {
+  background: #fff !important;
+}
+.sidebar,
+.sidebar-inner {
+  background: #fff !important;
+  color: #000 !important;
+}
+.sidebar {
+  border-left: 1px solid #eee;
+}
+.sidebar a,
+.sidebar-nav li,
+.site-state-item-count,
+.site-state-item-name,
+.site-author-name,
+.site-description,
+.post-toc a {
+  color: #000 !important;
+}
+.sidebar-nav li.sidebar-nav-active {
+  color: #000 !important;
+  border-bottom-color: #000 !important;
+}
+.post-meta-item,
+.post-meta-item a,
+.post-description {
+  color: #000 !important;
+}
+.menu-item a.menu-item-active {
+  background: rgba(255,255,255,0.15) !important;
+  color: #fff !important;
+}
+.post-eof {
+  margin: 40px auto 30px !important;
+  background: #ddd !important;
 }
