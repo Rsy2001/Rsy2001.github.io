@@ -1378,7 +1378,7 @@ pre code {
   vertical-align: middle;
 }
 .links-of-author a::before {
-  background: #c6c2ff;
+  background: #ff7460;
   display: inline-block;
   margin-right: 3px;
   transform: translateY(-2px);
@@ -3013,4 +3013,12 @@ header.header {
 /* 侧栏保持 Mist 原版深色，仅去掉滑入过渡避免渲染异常 */
 .sidebar {
   transition: none !important;
+}
+.posts-expand .post-meta {
+  justify-content: flex-start !important;
+}
+@media (max-width: 767px) {
+  .posts-expand .post-meta {
+    justify-content: center !important;
+  }
 }
