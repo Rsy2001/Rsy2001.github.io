@@ -1,2 +1,0 @@
-# syren.github.io
-myblog
